@@ -1,0 +1,47 @@
+{
+    "name": "Untitled",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "animation": "*",
+        "Browser Events Advanced": "github:The-Code-Zone/Browser-Events-Advanced-pxt-extension#v0.2.6"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "main.py",
+        "images.g.jres",
+        "images.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "2.0.3",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj",
+    "palette": [
+        "#000000",
+        "#FFFFFF",
+        "#000000",
+        "#E6194B",
+        "#F58231",
+        "#FFE119",
+        "#BFEF45",
+        "#3CB44B",
+        "#42D4F4",
+        "#4363D8",
+        "#911EB4",
+        "#F032E6",
+        "#A9A9A9",
+        "#808000",
+        "#DCBEFF",
+        "#800000"
+    ]
+}
